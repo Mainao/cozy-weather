@@ -1,7 +1,8 @@
 import { createRoot } from "react-dom/client";
+import WeatherWindow from "./components/WeatherWindow";
 
 const App = () => {
-    return <h1>Hello September!</h1>;
+    return <WeatherWindow />;
 };
 
 const container = document.getElementById("root");
